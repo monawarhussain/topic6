@@ -1,0 +1,24 @@
+table {
+    border: 1pt black solid;
+    background-color: white;
+    font-family: sans-serif;
+    margin:auto;
+    text-align: center;
+}
+
+caption, tfoot td {
+    background-color: orange;
+    font-weight: 900;
+    text-align: center;
+}
+
+thead td, .row-header {
+    background-color: black;
+    color: white;
+    font-weight: 900;
+}
+
+.cell {
+    border: 1pt black solid;
+    padding: 0.5em;
+}
